@@ -28,4 +28,4 @@ A simple web-based Expense Tracker application that helps users record, manage a
 
 👨‍💻 Developed By
 
-Rajath Poojary
+Ramya R Poojary
